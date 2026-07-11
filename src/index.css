@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* body {
+  font-family: 'Poppins', sans-serif;
+} */
+
+@layer components {
+  .container {
+    @apply px-4 md:px-10 ;
+  }
+
+.nav-items {
+  @apply block px-3 pt-2 pb-1 
+   border-b-2
+   border-transparent 
+   hover:border-[#FE7C45]
+   transition-all duration-200 ease-in-out;
+}
+
+
+}
