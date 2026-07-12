@@ -1,7 +1,6 @@
 import React from 'react'
 import { BiLocationPlus } from 'react-icons/bi'
 import { BsTelephone } from 'react-icons/bs'
-import { FcCellPhone } from 'react-icons/fc'
 import { MdEmail } from 'react-icons/md'
 
 const Info = () => {

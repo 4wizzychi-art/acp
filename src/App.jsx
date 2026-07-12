@@ -1,14 +1,15 @@
 import React from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Page from './page'
-import Navbar from './components/Navbar'
+import LogIn from './components/LogIn'
 
 const App = () => {
   return (
    <BrowserRouter>
    {/* <Navbar /> */}
    <Routes>
-<Route path='/' element={<Page />} />
+<Route path='/page' element={<Page />} />
+<Route path='/' element={<LogIn />} />
    </Routes>
    </BrowserRouter>
   )

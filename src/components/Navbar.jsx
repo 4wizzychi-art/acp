@@ -22,7 +22,7 @@ const [darkMode, setDarkMode] = useState(false);
 
 
   return (
-    <nav className="fixed top-0 dark:bg-[#121212]/90 bg-white/90 container mx-auto px-4 py-4 dark:text-white text-black">
+    <nav className="fixed top-0 dark:bg-[#121212]/90 bg-white/90 ps-6 container mx-auto px-4 py-4 dark:text-white text-black">
       <div className="flex items-center justify-between">
          <p className="text-2xl font-extrabold cursor-pointer">
           ACPFBA
@@ -30,15 +30,15 @@ const [darkMode, setDarkMode] = useState(false);
 
 <div className="flex gap-5">
           <div className="hidden md:flex items-center gap-8">
-          <Link to="/" className="nav-items">
+          <Link to="/page" className="nav-items">
             Inicio
           </Link>
 
-          <Link to="/" className="nav-items">
+          <Link to="/page" className="nav-items">
             Contacto
           </Link>
 
-          <Link to="/" className="nav-items">
+          <Link to="/page" className="nav-items">
             Tienda
           </Link>
 
@@ -93,7 +93,7 @@ const [darkMode, setDarkMode] = useState(false);
       >
         <div className="flex flex-col gap-4 rounded-lg bg-white text-black p-4 shadow-lg">
           <Link
-            to="/"
+            to="/page"
             className="nav-items"
             onClick={closeMenu}
           >
@@ -101,7 +101,7 @@ const [darkMode, setDarkMode] = useState(false);
           </Link>
 
           <Link
-            to="/"
+            to="/page"
             className="nav-items"
             onClick={closeMenu}
           >
@@ -109,7 +109,7 @@ const [darkMode, setDarkMode] = useState(false);
           </Link>
 
           <Link
-            to="/"
+            to="/page"
             className="nav-items"
             onClick={closeMenu}
           >

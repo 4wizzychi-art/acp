@@ -3,6 +3,9 @@ import Navbar from "./components/Navbar";
 import Ball from "./components/Ball";
 import Options from "./components/Options";
 import Info from "./components/Info";
+import Player from "./components/Player";
+import Socials from "./components/Socials";
+
 
 const Page = () => {
   return (
@@ -11,6 +14,9 @@ const Page = () => {
   <Ball />
   <Options />
   <Info />
+  <Player />
+  <Socials />
+  {/* <LogIn /> */}
 </div>
   );
 };

@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -12,6 +11,9 @@
     @apply px-4 md:px-10 ;
   }
 
+  .input{
+    @apply px-2 py-2 bg-white w-full rounded-sm mt-6;
+  }
 .nav-items {
   @apply block px-3 pt-2 pb-1 
    border-b-2
