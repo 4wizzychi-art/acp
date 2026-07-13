@@ -2,6 +2,11 @@ import React from 'react'
 import { useState } from "react";
 import player from '../images/box.png'
 import { useNavigate } from "react-router-dom";
+import icon1 from '../images/facebook-icon.png';
+import icon2 from '../images/iphone.png';
+import icon3 from '../images/google.png';
+import icon4 from '../images/x.png';
+import { motion } from "motion/react"
 
 const LogIn = () => {
   const navigate = useNavigate();
@@ -38,7 +43,12 @@ const LogIn = () => {
 
   return (
     <div className="min-h-screen bg-[#181818] flex items-center justify-center">
-      <div className="grid grid-cols-12  bg-[#242424] rounded-lg overflow-hidden shadow-xl">
+      <motion.div 
+      initial={{ opacity: 0, scale: 0.99 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{duration: 0.4, ease: 'easeInOut'}}
+      
+      className="grid grid-cols-12  bg-[#242424] rounded-lg overflow-hidden shadow-xl">
 
      
         <div className="md:col-span-6 col-span-12 p-10 text-white">
@@ -58,6 +68,7 @@ const LogIn = () => {
               <input
                 type="text"
                 name="email"
+                 autoComplete="off"
                 value={form.email}
                 onChange={handleChange}
                 className="w-full mt-1 px-3 py-2 rounded-md bg-transparent border border-gray-500 outline-none focus:border-orange-400"
@@ -130,16 +141,16 @@ const LogIn = () => {
           </div>
 
           <div className="flex justify-center gap-8 text-2xl">
-            <span>📘</span>
-            <span>🍎</span>
-            <span>🟢</span>
-            <span>🐦</span>
+            <img className='box' src={icon1} alt="" />
+            <img className='box'  src={icon2} alt="" />
+            <img className='box' src={icon3} alt="" />
+            <img className='box' src={icon4} alt="" />
           </div>
         </div>
 
         {/* Right Side */}
-   <img className='md:col-span-6 col-span-12' src={player} alt="" />
-      </div>
+   <img className='md:col-span-6 col-span-12 hidden md:block w-124 h-150' src={player} alt="" />
+      </motion.div>
     </div>
   );
 };

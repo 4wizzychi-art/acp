@@ -22,5 +22,9 @@
    transition-all duration-200 ease-in-out;
 }
 
+.box{
+  @apply w-8 h-8
+}
+
 
 }

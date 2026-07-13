@@ -22,7 +22,7 @@ const [darkMode, setDarkMode] = useState(false);
 
 
   return (
-    <nav className="fixed top-0 dark:bg-[#121212]/90 bg-white/90 ps-6 container mx-auto px-4 py-4 dark:text-white text-black">
+    <nav className="fixed top-0 dark:bg-[#121212] bg-white ps-6 container mx-auto px-4 py-4 dark:text-white text-black">
       <div className="flex items-center justify-between">
          <p className="text-2xl font-extrabold cursor-pointer">
           ACPFBA
