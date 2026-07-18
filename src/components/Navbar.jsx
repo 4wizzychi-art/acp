@@ -97,7 +97,7 @@ Contact
             className="nav-items"
             onClick={closeMenu}
           >
-            Inicio
+            Start
           </Link>
 
           <Link
@@ -105,7 +105,7 @@ Contact
             className="nav-items"
             onClick={closeMenu}
           >
-            Contacto
+            Contact
           </Link>
 
           <Link
@@ -113,7 +113,7 @@ Contact
             className="nav-items"
             onClick={closeMenu}
           >
-            Tienda
+            Store
           </Link>
 
           <Link

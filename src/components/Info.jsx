@@ -21,7 +21,7 @@ className='col-span-12 md:col-span-6 flex-col gap-3 flex items-center'>
 <motion.div
   initial={{ opacity: 0, y: -100 }}
   whileInView={{ opacity: 1, y: 0 }}
-  viewport={{ amount: 0.8 }}
+  viewport={{ amount: 0.3 }}
   transition={{
     type: "spring",
     stiffness: 120,
