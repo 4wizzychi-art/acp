@@ -26,8 +26,8 @@ initial={{ opacity: 0 , x : 20 }}
 animate={{ opacity: 1 , x : 0 }}
 transition={ {duration: 0.5} }
 className='md:col-span-6 col-span-12 text-end justify-end'>
-  <h2 className='font-bold text-md md:text-4xl '>Asoc. Civil de Preparadores Físicos de Basquetbol Argentino</h2>
-  <p className='mt-7 text-[10px] md:text-[16px]'>Buscamos promover el desarrollo profesional y la excelencia en la preparación física de nuestros atletas. Trabajamos para potenciar el rendimiento de los jugadores y contribuir al crecimiento de nuestro deporte nacional. ¡Unite y juntos llevemos el básquet argentino a otro nivel!</p>
+  <h2 className='font-bold text-md md:text-4xl '>Civil Association of Argentine Basketball Physical Trainers</h2>
+  <p className='mt-7 text-[10px] md:text-[16px]'>We aim to foster professional development and excellence in our athletes' physical conditioning. We work to boost player performance and contribute to the growth of our national sport. Join us, and together let's take Argentine basketball to the next level!</p>
 <div className="flex justify-end mt-8">
   <img className="md:w-7 w-7" src={icon} alt="" />
 </div>

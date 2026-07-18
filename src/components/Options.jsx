@@ -6,17 +6,17 @@ const Options = () => {
   const options = [
     {
       id: 1,
-      title: "Socio Nuevo",
+      title: "New Member",
       price: "$8.000",
     },
     {
       id: 2,
-      title: "Socio Pleno",
+      title: "New Member",
       price: "$8.000",
     },
     {
       id: 3,
-      title: "Renovación",
+      title: "Renewal",
       price: "$6.500",
     },
   ];
@@ -24,7 +24,7 @@ const Options = () => {
   return (
     <div className="mt-6 container flex justify-center flex-col mx-auto">
       <p className="text-center text-2xl dark:text-white text-black font-bold mb-6">
-        Asóciate
+Associate
       </p>
 
      <div className="grid grid-cols-12 md:gap-6 gap-1">
@@ -71,7 +71,7 @@ const Options = () => {
           whileTap={{ scale: 0.95 }}
           className="w-full mt-2 md:mt-3 text-[8px] md:text-[14px] px-2 py-1 md:px-5 md:py-2 rounded-sm bg-orange-300 text-white"
         >
-          Comprar ahora
+Buy now
         </motion.button>
       </div>
     </motion.div>
